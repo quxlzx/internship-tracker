@@ -13159,7 +13159,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan 2026-11-10",
       "tags": [
         "ml",
@@ -13167,7 +13167,7 @@
       ],
       "notes": "",
       "added": "2026-11-10",
-      "updated": "2026-11-10"
+      "updated": "2026-12-07"
     },
     {
       "id": "kiewit-machine-learning-intern-kiewit-data-services-summer-2",
@@ -25848,6 +25848,349 @@
       "notes": "",
       "added": "2026-12-06",
       "updated": "2026-12-06"
+    },
+    {
+      "id": "microsoft-software-engineer-intern-coreai",
+      "company": "Microsoft",
+      "role": "Software Engineer Intern - CoreAI",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "location": "San Francisco / Redmond / NYC",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "amazon-sde-intern-artificial-general-intelligence-summer-202",
+      "company": "Amazon",
+      "role": "SDE Intern - Artificial General Intelligence - Summer 2027",
+      "url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027-us",
+      "location": "Boston / Seattle / Bellevue / Sunnyvale",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "amazon-software-engineering-intern-summer-2027-sf",
+      "company": "Amazon",
+      "role": "Software Engineering Intern - Summer 2027 (SF)",
+      "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "amazon-software-engineering-intern-summer-2027-sf-alt-req",
+      "company": "Amazon",
+      "role": "Software Engineering Intern - Summer 2027 (SF alt req)",
+      "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "general-motors-2027-summer-intern-ai-ml-engineer-autonomous--3",
+      "company": "General Motors",
+      "role": "2027 Summer Intern - AI/ML Engineer - Autonomous Vehicles",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439",
+      "location": "Sunnyvale / Seattle",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "databricks-software-engineering-intern-2027-3",
+      "company": "Databricks",
+      "role": "Software Engineering Intern (2027)",
+      "url": "https://boards.greenhouse.io/databricks/jobs/6865687002",
+      "location": "Bellevue / Mountain View (+intl)",
+      "remote": false,
+      "pay": "$54+/hr SF Bay Area range (employer-posted, via Greenhouse)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "domino-data-lab-software-engineer-intern-campus-recruiting-2",
+      "company": "Domino Data Lab",
+      "role": "Software Engineer Intern - Campus Recruiting 2027",
+      "url": "https://boards.greenhouse.io/dominodatalab/jobs/7992560",
+      "location": "New York, NY",
+      "remote": false,
+      "pay": "$50-$55/hr (employer-posted, via jobbie list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "domino-data-lab-forward-deployed-engineer-intern-campus-recr",
+      "company": "Domino Data Lab",
+      "role": "Forward Deployed Engineer Intern - Campus Recruiting 2027",
+      "url": "https://boards.greenhouse.io/dominodatalab/jobs/7992534",
+      "location": "New York, NY",
+      "remote": false,
+      "pay": "$50-$55/hr (employer-posted, via jobbie list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "cloudflare-software-engineer-intern-2027",
+      "company": "Cloudflare",
+      "role": "Software Engineer Intern (2027)",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197",
+      "location": "In-Office US",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "t-mobile-summer-2027-ai-platform-engineering-internship-2",
+      "company": "T-Mobile",
+      "role": "Summer 2027 AI Platform Engineering Internship",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Summer-2027-AI-Platform-Engineering-Internship_REQ383829",
+      "location": "Atlanta, GA",
+      "remote": false,
+      "pay": "$27/hr (employer-posted, via jobbie list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "internship",
+        "ai-infra"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "solidigm-ai-software-engineer-intern-2",
+      "company": "Solidigm",
+      "role": "AI Software Engineer Intern",
+      "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern",
+      "location": "San Jose, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "solidigm-ai-software-engineer-intern-3",
+      "company": "Solidigm",
+      "role": "AI Software Engineer Intern",
+      "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern",
+      "location": "Longmont, CO",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "visa-software-engineer-intern-2027",
+      "company": "Visa",
+      "role": "Software Engineer Intern - 2027",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/Software-Engineer--Intern---2027-Foster-City--CA_REF085527W",
+      "location": "Foster City, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "rivian-data-engineering-intern-ai-analytics-may-jun-dec-2027",
+      "company": "Rivian",
+      "role": "Data Engineering Intern - AI & Analytics (May/Jun-Dec 2027)",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c",
+      "location": "Palo Alto, CA",
+      "remote": false,
+      "pay": "$51/hr (employer-posted, via speedyapply list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "data",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "kla-engineering-ai-analytics-for-robotics-intern",
+      "company": "KLA",
+      "role": "Engineering AI Analytics for Robotics Intern",
+      "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
+      "location": "Milpitas, CA",
+      "remote": false,
+      "pay": "$35-$58/hr (employer-posted, via jobbie list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
+    },
+    {
+      "id": "cariad-intern-engineer-i-vla-triage-infrastructure-optimizat",
+      "company": "CARIAD",
+      "role": "Intern Engineer I - VLA Triage & Infrastructure Optimization",
+      "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
+      "location": "Mountain View, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-07",
+      "tags": [
+        "ml",
+        "internship",
+        "ai-infra"
+      ],
+      "notes": "",
+      "added": "2026-12-07",
+      "updated": "2026-12-07"
     }
   ]
 }
