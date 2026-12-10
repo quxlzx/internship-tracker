@@ -16760,7 +16760,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan 2026-11-19",
       "tags": [
         "ml",
@@ -16768,7 +16768,7 @@
       ],
       "notes": "speedyapply age: 2d",
       "added": "2026-11-19",
-      "updated": "2026-11-19"
+      "updated": "2026-12-10"
     },
     {
       "id": "servicenow-ai-identity-intern",
@@ -26947,6 +26947,202 @@
       "notes": "",
       "added": "2026-12-09",
       "updated": "2026-12-09"
+    },
+    {
+      "id": "waymo-2027-summer-intern-bs-infrastructure-software-engineer",
+      "company": "Waymo",
+      "role": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+      "url": "https://careers.withwaymo.com/jobs/2027-summer-intern-bs-infrastructure-software-engineer-simulation-mountain-view-california-united-states",
+      "location": "Mountain View, CA",
+      "remote": false,
+      "pay": "$60/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-10",
+      "tags": [
+        "ml",
+        "internship",
+        "infra"
+      ],
+      "notes": "",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "sierra-software-engineer-intern-agent-summer-2027",
+      "company": "Sierra",
+      "role": "Software Engineer Intern, Agent (Summer 2027)",
+      "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-10",
+      "tags": [
+        "ml",
+        "internship",
+        "llm",
+        "agent"
+      ],
+      "notes": "",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "samsung-research-america-2027-summer-intern-ml-research-engi",
+      "company": "Samsung Research America",
+      "role": "2027 Summer Intern, ML Research Engineer (AI Agent Security)",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+      "location": "Mountain View, CA",
+      "remote": false,
+      "pay": "$44/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-10",
+      "tags": [
+        "ml",
+        "internship",
+        "llm",
+        "agent"
+      ],
+      "notes": "",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "cisco-software-engineer-data-ai-i-intern-united-states",
+      "company": "Cisco",
+      "role": "Software Engineer Data & AI I (Intern) - United States",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704",
+      "location": "Fulton, MD",
+      "remote": false,
+      "pay": "$44K-$185K annual range (employer-posted Workday)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-10",
+      "tags": [
+        "ml",
+        "internship",
+        "ai"
+      ],
+      "notes": "",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "smartsheet-software-engineering-internship-agent-engineering",
+      "company": "Smartsheet",
+      "role": "Software Engineering Internship - Agent Engineering",
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
+      "location": "Bellevue, WA",
+      "remote": false,
+      "pay": "$40/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-10",
+      "tags": [
+        "ml",
+        "internship",
+        "agent"
+      ],
+      "notes": "",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "icapital-network-ai-summer-2027-intern",
+      "company": "iCapital Network",
+      "role": "AI - Summer 2027 Intern",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002",
+      "location": "New York, NY",
+      "remote": false,
+      "pay": "$55/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-10",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "forward-networks-ai-engineering-intern",
+      "company": "Forward Networks",
+      "role": "AI Engineering Intern",
+      "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003",
+      "location": "Santa Clara, CA",
+      "remote": false,
+      "pay": "$40/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-10",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "goaly-applied-ai-engineer-intern-summer-2027",
+      "company": "Goaly",
+      "role": "Applied AI Engineer Intern - Summer 2027",
+      "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db",
+      "location": "Palo Alto, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-10",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "vertiv-ai-intern-summer-2027",
+      "company": "Vertiv",
+      "role": "AI Intern (Summer 2027)",
+      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620",
+      "location": "Huntsville, AL",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-10",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
     }
   ]
 }
