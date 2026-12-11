@@ -14714,15 +14714,15 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan 2026-11-11",
       "tags": [
         "ml",
         "internship"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-11",
-      "updated": "2026-11-11"
+      "updated": "2026-12-11"
     },
     {
       "id": "valmont-ai-data-engineering-intern",
@@ -15591,16 +15591,16 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-11-16",
       "tags": [
         "ml",
         "internship",
         "swe"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-16",
-      "updated": "2026-11-16"
+      "updated": "2026-12-11"
     },
     {
       "id": "general-motors-2027-intern-ai-ml-engineer-autonomous-vehicle",
@@ -15805,16 +15805,16 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-11-18",
       "tags": [
         "ml",
         "internship",
         "ai-infra"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-18",
-      "updated": "2026-11-18"
+      "updated": "2026-12-11"
     },
     {
       "id": "kensho-s-p-global-machine-learning-engineer-summer-intern-20",
@@ -16298,15 +16298,15 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan 2026-11-19",
       "tags": [
         "ml",
         "internship"
       ],
-      "notes": "speedyapply age: 1d",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-19",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "id": "crowdstrike-ai-research-launch-intern",
@@ -16802,15 +16802,15 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan 2026-11-19",
       "tags": [
         "ml",
         "internship"
       ],
-      "notes": "speedyapply age: 4d",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-19",
-      "updated": "2026-11-19"
+      "updated": "2026-12-11"
     },
     {
       "id": "asml-internship-euv-data-science-and-analytics",
@@ -20121,7 +20121,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-11-20",
       "tags": [
         "ml",
@@ -20129,9 +20129,9 @@
         "llm",
         "ai-infra"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-11"
     },
     {
       "id": "samsung-semiconductor-intern-architecture-research-engineer-",
@@ -20765,15 +20765,15 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-11-21",
       "tags": [
         "ml",
         "internship"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-21",
-      "updated": "2026-11-21"
+      "updated": "2026-12-11"
     },
     {
       "id": "afterquery-ai-ml-research-intern",
@@ -20891,15 +20891,15 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-11-21",
       "tags": [
         "ml",
         "internship"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-21",
-      "updated": "2026-11-21"
+      "updated": "2026-12-11"
     },
     {
       "id": "symbotic-intern-machine-learning-ops",
@@ -21357,16 +21357,16 @@
       "pay_source": "employer-posted",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-11-24",
       "tags": [
         "swe",
         "internship",
         "systems"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-24",
-      "updated": "2026-11-24"
+      "updated": "2026-12-11"
     },
     {
       "id": "nvidia-accounting-ai-solution-engineer-intern-summer-2027",
@@ -22139,16 +22139,16 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-11-29",
       "tags": [
         "swe",
         "ml",
         "internship"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-11-29",
-      "updated": "2026-11-29"
+      "updated": "2026-12-11"
     },
     {
       "id": "general-motors-2027-summer-intern-software-engineer-av-ai-pl",
@@ -23807,15 +23807,15 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-01",
       "tags": [
         "ml",
         "internship"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-12-01",
-      "updated": "2026-12-01"
+      "updated": "2026-12-11"
     },
     {
       "id": "honeywell-artificial-intelligence-machine-learning-summer-20",
@@ -25221,14 +25221,14 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-03",
       "tags": [
         "internship"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-12-03",
-      "updated": "2026-12-03"
+      "updated": "2026-12-11"
     },
     {
       "id": "general-motors-2027-summer-intern-ai-acceleration-engineerin",
@@ -25671,16 +25671,16 @@
       "pay_source": "employer-posted",
       "deadline": null,
       "term": "Fall 2026/2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-06",
       "tags": [
         "ai-infra",
         "ml",
         "internship"
       ],
-      "notes": "VLA (vision-language-action) infra",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-11"
     },
     {
       "id": "mill-data-infrastructure-intern-spring-2027",
@@ -26181,16 +26181,16 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-07",
       "tags": [
         "ml",
         "internship",
         "ai-infra"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-12-07",
-      "updated": "2026-12-07"
+      "updated": "2026-12-11"
     },
     {
       "id": "intel-ai-and-gpu-research-undergraduate-intern",
@@ -26392,15 +26392,15 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-08",
       "tags": [
         "ml",
         "internship"
       ],
-      "notes": "",
+      "notes": "greenhouse boards-api 404 (posting purged) - liveness sweep 2026-12-11",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "northrop-grumman-2027-ai-and-data-analyst-intern-falls-churc",
@@ -27143,6 +27143,176 @@
       "notes": "",
       "added": "2026-12-10",
       "updated": "2026-12-10"
+    },
+    {
+      "id": "waymo-2027-summer-intern-bs-ms-machine-learning-engineer-2",
+      "company": "Waymo",
+      "role": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "url": "https://boards.greenhouse.io/waymo/jobs/8464008",
+      "location": "Mountain View, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-11",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "waymo-2027-summer-intern-bs-ms-software-engineer-simulation-",
+      "company": "Waymo",
+      "role": "2027 Summer Intern, BS/MS, Software Engineer (Simulation/Infra, Multiple Teams)",
+      "url": "https://boards.greenhouse.io/waymo/jobs/8465430",
+      "location": "Mountain View, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-11",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "amazon-software-engineering-intern-summer-2027",
+      "company": "Amazon",
+      "role": "Software Engineering Intern (Summer 2027)",
+      "url": "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "pay": "$53/hr (employer-posted, via speedyapply list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-11",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "tesla-software-engineer-intern-si-reinforcement-learning",
+      "company": "Tesla",
+      "role": "Software Engineer Intern - SI Reinforcement Learning",
+      "url": "https://www.tesla.com/careers/search/job/289241",
+      "location": "Palo Alto, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-11",
+      "tags": [
+        "ml",
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "smartsheet-software-engineering-internship-resource-manageme",
+      "company": "Smartsheet",
+      "role": "Software Engineering Internship, Resource Management Team",
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930",
+      "location": "Washington, US",
+      "remote": false,
+      "pay": "$40/hr (employer-posted, via jobbie list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-11",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "salesforce-summer-2027-intern-devops-engineer-security-gover",
+      "company": "Salesforce",
+      "role": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
+      "location": "San Francisco, CA +2",
+      "remote": false,
+      "pay": "$54/hr (employer-posted, via speedyapply list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-11",
+      "tags": [
+        "infra",
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "general-dynamics-it-summer-2027-artificial-intelligence-mach",
+      "company": "General Dynamics IT",
+      "role": "Summer 2027 Artificial Intelligence/Machine Learning Associate Internship",
+      "url": "https://gdit.wd5.myworkdayjobs.com/GDIT_EarlyTalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
+      "location": "Chantilly, VA",
+      "remote": false,
+      "pay": "$23-$31/hr (employer-posted, via jobbie list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-11",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "cisco-software-engineer-full-stack-backend-i-intern-united-s",
+      "company": "Cisco",
+      "role": "Software Engineer Full Stack Backend I (Intern) - United States",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710",
+      "location": "Fulton, MD",
+      "remote": false,
+      "pay": "$44K-$185K (employer-posted range as listed, via jobbie list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-11",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     }
   ]
 }
