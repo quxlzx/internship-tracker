@@ -27508,6 +27508,324 @@
       "notes": "",
       "added": "2026-12-12",
       "updated": "2026-12-12"
+    },
+    {
+      "id": "google-software-engineering-intern-summer-2027-2",
+      "company": "Google",
+      "role": "Software Engineering Intern, Summer 2027",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/95046224276529862-software-engineering-intern-summer-2027",
+      "location": "US, multiple locations",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "ml",
+        "internship",
+        "swe"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "snap-software-engineer-intern-summer-2027",
+      "company": "Snap",
+      "role": "Software Engineer Intern, Summer 2027",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Software-Engineer-Intern--Summer-2027_H127SWEI",
+      "location": "Santa Monica, CA (+2)",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "amazon-software-engineering-intern-summer-2027-2",
+      "company": "Amazon",
+      "role": "Software Engineering Intern (Summer 2027)",
+      "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "pay": "$53/hr (employer-posted)",
+      "pay_source": "employer-posted",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "amazon-software-engineering-intern-summer-2027-3",
+      "company": "Amazon",
+      "role": "Software Engineering Intern (Summer 2027)",
+      "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "pay": "$53/hr (employer-posted)",
+      "pay_source": "employer-posted",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "atoms-ai-research-intern-bs-ms",
+      "company": "Atoms",
+      "role": "AI Research Intern (BS/MS)",
+      "url": "https://boards.greenhouse.io/atoms/jobs/8980560002",
+      "location": "Mountain View, CA",
+      "remote": false,
+      "pay": "$70/hr (employer-posted)",
+      "pay_source": "employer-posted",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "rescale-intern-software-engineer-agent-platform",
+      "company": "Rescale",
+      "role": "Intern - Software Engineer, Agent Platform",
+      "url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f",
+      "location": "Remote (US)",
+      "remote": false,
+      "pay": "$48.35/hr (employer-posted)",
+      "pay_source": "employer-posted",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "ml",
+        "internship",
+        "swe"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "northrop-grumman-2027-software-engineer-intern-chantilly-va",
+      "company": "Northrop Grumman",
+      "role": "2027 Software Engineer Intern (Chantilly VA)",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870",
+      "location": "Chantilly, VA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "northrop-grumman-2027-intern-software-engineer",
+      "company": "Northrop Grumman",
+      "role": "2027 Intern Software Engineer",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952",
+      "location": "Melbourne, FL",
+      "remote": false,
+      "pay": "$18-$42/hr (employer-posted)",
+      "pay_source": "employer-posted",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "t-mobile-summer-2027-software-engineering-internship-3",
+      "company": "T-Mobile",
+      "role": "Summer 2027 Software Engineering Internship",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171",
+      "location": "Overland Park, KS",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "kla-software-engineer-intern",
+      "company": "KLA",
+      "role": "Software Engineer Intern",
+      "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Software-Engineer-Intern_2643014-2",
+      "location": "Ann Arbor, MI",
+      "remote": false,
+      "pay": "$29-$50/hr (employer-posted)",
+      "pay_source": "employer-posted",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "zebra-technologies-2027-summer-internship-us-software-engine-3",
+      "company": "Zebra Technologies",
+      "role": "2027 Summer Internship (US) - Software Engineer",
+      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651",
+      "location": "Lincolnshire, IL",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "samsung-research-america-2027-summer-intern-software-enginee",
+      "company": "Samsung Research America",
+      "role": "2027 Summer Intern, Software Engineer, Knox Security",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
+      "location": "Mountain View, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "hyundai-motor-company-adas-perception-ml-engineering-intern-",
+      "company": "Hyundai Motor Company",
+      "role": "ADAS Perception & ML Engineering Intern, Summer 2027",
+      "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/",
+      "location": "Superior Township, MI (Detroit area)",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "general-dynamics-it-summer-2027-artificial-intelligence-soft",
+      "company": "General Dynamics IT",
+      "role": "Summer 2027 Artificial Intelligence & Software Developer Internship",
+      "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1",
+      "location": "Sterling, VA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "ml",
+        "internship",
+        "swe"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "rivian-uiuc-research-park-intern-ml-ai-motor-controls-algori-2",
+      "company": "Rivian",
+      "role": "UIUC Research Park Intern - ML/AI Motor Controls Algorithm",
+      "url": "https://us-careers-rivian.icims.com/jobs/40046/job",
+      "location": "Champaign, IL",
+      "remote": false,
+      "pay": "$51/hr (employer-posted)",
+      "pay_source": "employer-posted",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-13",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
     }
   ]
 }
