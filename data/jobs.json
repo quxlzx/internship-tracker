@@ -27826,6 +27826,93 @@
       "notes": "",
       "added": "2026-12-13",
       "updated": "2026-12-13"
+    },
+    {
+      "id": "anduril-industries-winter-2027-software-engineer-co-op",
+      "company": "Anduril Industries",
+      "role": "Winter 2027 Software Engineer Co-op",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007",
+      "location": "Quincy, MA",
+      "remote": false,
+      "pay": "$42-$60/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-14",
+      "tags": [
+        "ml",
+        "internship",
+        "swe"
+      ],
+      "notes": "",
+      "added": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "id": "charta-health-software-engineer-fde-platform-intern",
+      "company": "Charta Health",
+      "role": "Software Engineer (FDE / Platform) - Intern",
+      "url": "https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf",
+      "location": "San Francisco / New York, NY",
+      "remote": false,
+      "pay": "$45-$65/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-14",
+      "tags": [
+        "internship",
+        "swe",
+        "ai"
+      ],
+      "notes": "",
+      "added": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "id": "national-life-group-data-science-intern-summer-2027",
+      "company": "National Life Group",
+      "role": "Data Science Intern - Summer 2027",
+      "url": "https://boards.greenhouse.io/nlginterns/jobs/4489021009",
+      "location": "Addison, TX / Montpelier, VT",
+      "remote": false,
+      "pay": "$19-$28/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-14",
+      "tags": [
+        "ml",
+        "internship",
+        "data"
+      ],
+      "notes": "",
+      "added": "2026-12-14",
+      "updated": "2026-12-14"
+    },
+    {
+      "id": "biomerieux-machine-learning-co-op-winter-spring-2027",
+      "company": "bioMerieux",
+      "role": "Machine Learning Co-Op (Winter/Spring 2027)",
+      "url": "https://jobs.jobvite.com/biofiredx/job/ol94AfwS",
+      "location": "Durham, NC",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-14",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-14",
+      "updated": "2026-12-14"
     }
   ]
 }
