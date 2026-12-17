@@ -23009,7 +23009,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-01",
       "tags": [
         "ml",
@@ -23017,7 +23017,7 @@
       ],
       "notes": "",
       "added": "2026-12-01",
-      "updated": "2026-12-01"
+      "updated": "2026-12-17"
     },
     {
       "id": "sony-research-engineer-intern-ethical-creative-and-protectiv",
@@ -23975,7 +23975,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-01",
       "tags": [
         "ml",
@@ -23983,7 +23983,7 @@
       ],
       "notes": "",
       "added": "2026-12-01",
-      "updated": "2026-12-01"
+      "updated": "2026-12-17"
     },
     {
       "id": "lutron-summer-2027-data-science-and-machine-learning-intern--2",
@@ -25776,7 +25776,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-06",
       "tags": [
         "swe",
@@ -25784,7 +25784,7 @@
       ],
       "notes": "Robotics company SWE",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-17"
     },
     {
       "id": "sonatype-software-engineer-intern-2027-summer",
@@ -28400,6 +28400,132 @@
       "notes": "",
       "added": "2026-12-16",
       "updated": "2026-12-16"
+    },
+    {
+      "id": "anduril-2027-software-engineer-intern-connected-warfare",
+      "company": "Anduril",
+      "role": "2027 Software Engineer Intern - Connected Warfare",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007",
+      "location": "Washington, DC",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-17",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "terrapower-ai-developer-intern",
+      "company": "TerraPower",
+      "role": "AI Developer Intern",
+      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+      "location": "Bellevue, WA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-17",
+      "tags": [
+        "ai",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "smartsheet-software-engineering-intern-create-onboarding-lea",
+      "company": "Smartsheet",
+      "role": "Software Engineering Intern - Create, Onboarding & Learning",
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+      "location": "Bellevue, WA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-17",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "lg-ai-research-ai-scientist-engineer-intern-ann-arbor",
+      "company": "LG AI Research",
+      "role": "AI Scientist/Engineer Intern (Ann Arbor)",
+      "url": "https://boards.greenhouse.io/lgairesearch/jobs/4130830005",
+      "location": "Ann Arbor, MI",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-17",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "handshake-software-engineer-intern",
+      "company": "Handshake",
+      "role": "Software Engineer Intern",
+      "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "pay": "$49/hr (employer-posted, Ashby comp block)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-17",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "nvidia-developer-relations-intern-physical-ai-summer-2027",
+      "company": "NVIDIA",
+      "role": "Developer Relations Intern, Physical AI - Summer 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603",
+      "location": "Santa Clara, CA",
+      "remote": false,
+      "pay": "$62/hr (aggregator-reported)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-17",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-17",
+      "updated": "2026-12-17"
     }
   ]
 }
