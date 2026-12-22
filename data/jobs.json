@@ -14336,7 +14336,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan 2026-11-11",
       "tags": [
         "ml",
@@ -14344,7 +14344,7 @@
       ],
       "notes": "",
       "added": "2026-11-11",
-      "updated": "2026-11-11"
+      "updated": "2026-12-22"
     },
     {
       "id": "woodmenlife-2027-summer-ai-engineer-intern",
@@ -29150,6 +29150,182 @@
       "notes": "",
       "added": "2026-12-21",
       "updated": "2026-12-21"
+    },
+    {
+      "id": "collaborative-robotics-swe-intern-autonomy-rising-senior",
+      "company": "Collaborative Robotics",
+      "role": "SWE Intern - Autonomy (Rising Senior)",
+      "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0",
+      "location": "Santa Clara, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-22",
+      "tags": [
+        "ml",
+        "internship",
+        "robotics"
+      ],
+      "notes": "",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "first-resonance-software-engineer-intern-platform",
+      "company": "First Resonance",
+      "role": "Software Engineer Intern - Platform",
+      "url": "https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7",
+      "location": "Los Angeles, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-22",
+      "tags": [
+        "swe",
+        "internship",
+        "platform"
+      ],
+      "notes": "",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "boston-dynamics-software-intern-ai-ml-logistics-robotics-atl",
+      "company": "Boston Dynamics",
+      "role": "Software Intern - AI/ML, Logistics Robotics (Atlas Team)",
+      "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+      "location": "Waltham, MA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": "2027-06-01",
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-22",
+      "tags": [
+        "ml",
+        "internship",
+        "robotics"
+      ],
+      "notes": "",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "state-street-agentic-ai-engineering-technology-intern-jan-ju",
+      "company": "State Street",
+      "role": "Agentic AI Engineering Technology Intern (Jan-Jun 2027)",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277",
+      "location": "Burlington, MA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-22",
+      "tags": [
+        "ml",
+        "internship",
+        "agentic-ai"
+      ],
+      "notes": "",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "wellmark-software-engineer-intern-ai-platform-team",
+      "company": "Wellmark",
+      "role": "Software Engineer Intern - AI Platform Team",
+      "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000159260670",
+      "location": "Des Moines, IA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-22",
+      "tags": [
+        "ml",
+        "swe",
+        "internship",
+        "ai-platform"
+      ],
+      "notes": "",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "gm-financial-intern-data-engineer",
+      "company": "GM Financial",
+      "role": "Intern - Data Engineer",
+      "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
+      "location": "Fort Worth, TX",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-22",
+      "tags": [
+        "swe",
+        "data",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "astera-labs-applied-ai-engineer-intern-silicon-engineering",
+      "company": "Astera Labs",
+      "role": "Applied AI Engineer Intern (Silicon Engineering)",
+      "url": "https://boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005",
+      "location": "San Jose, CA",
+      "remote": false,
+      "pay": "$35/hr (employer-posted, relayed via jobbie-bot list)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-22",
+      "tags": [
+        "ml",
+        "internship",
+        "ai-infra"
+      ],
+      "notes": "",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "lockheed-martin-software-engineer-cyber-intern",
+      "company": "Lockheed Martin",
+      "role": "Software Engineer - Cyber - Intern",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478571656",
+      "location": "Hanover, MD",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-22",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
     }
   ]
 }
