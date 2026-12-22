@@ -29204,7 +29204,7 @@
       "remote": false,
       "pay": "",
       "pay_source": "",
-      "deadline": "2027-06-01",
+      "deadline": null,
       "term": "Summer 2027",
       "status": "new",
       "source": "daily-scan-2026-12-22",
@@ -29213,7 +29213,7 @@
         "internship",
         "robotics"
       ],
-      "notes": "",
+      "notes": "June 2027 = start date, not application deadline",
       "added": "2026-12-22",
       "updated": "2026-12-22"
     },
