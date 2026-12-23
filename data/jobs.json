@@ -29326,6 +29326,92 @@
       "notes": "",
       "added": "2026-12-22",
       "updated": "2026-12-22"
+    },
+    {
+      "id": "sierra-nevada-corporation-ai-intern-summer-2027",
+      "company": "Sierra Nevada Corporation",
+      "role": "AI Intern (Summer 2027)",
+      "url": "https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254",
+      "location": "Lone Tree, CO",
+      "remote": false,
+      "pay": "$24-$32/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-23",
+      "tags": [
+        "ml",
+        "internship",
+        "ai-agents"
+      ],
+      "notes": "",
+      "added": "2026-12-23",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "faith-technologies-ai-engineer-intern-summer-2027",
+      "company": "Faith Technologies",
+      "role": "AI Engineer Intern - Summer 2027",
+      "url": "https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
+      "location": "Menasha, WI",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-23",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-23",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "appian-software-engineering-intern",
+      "company": "Appian",
+      "role": "Software Engineering Intern",
+      "url": "https://boards.greenhouse.io/appian/jobs/8041237",
+      "location": "McLean, VA",
+      "remote": false,
+      "pay": "$50/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-23",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-23",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "tapestry-energy-2027-intern-software-engineering-backend",
+      "company": "Tapestry Energy",
+      "role": "2027 Intern, Software Engineering (Backend)",
+      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
+      "location": "New York, NY",
+      "remote": false,
+      "pay": "$98K-$141K/yr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-23",
+      "tags": [
+        "swe",
+        "internship",
+        "backend"
+      ],
+      "notes": "",
+      "added": "2026-12-23",
+      "updated": "2026-12-23"
     }
   ]
 }
