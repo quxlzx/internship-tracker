@@ -14945,7 +14945,7 @@
       "pay_source": "",
       "deadline": "2026-11-30",
       "term": "Summer 2027",
-      "status": "new",
+      "status": "dropped",
       "source": "daily-scan 2026-11-11",
       "tags": [
         "swe",
@@ -14953,7 +14953,7 @@
       ],
       "notes": "",
       "added": "2026-11-11",
-      "updated": "2026-11-11"
+      "updated": "2026-12-25"
     },
     {
       "id": "tiktok-machine-learning-engineer-intern-e-commerce-recommend-6",
@@ -29558,6 +29558,48 @@
       "notes": "",
       "added": "2026-12-24",
       "updated": "2026-12-24"
+    },
+    {
+      "id": "amazon-front-end-engineer-internship-2027-us",
+      "company": "Amazon",
+      "role": "Front-End Engineer Internship - 2027 (US)",
+      "url": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
+      "location": "Seattle, WA / Chicago, IL / Bellevue, WA + other US",
+      "remote": false,
+      "pay": "$53/hr (aggregator relay of employer-posted range)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan 2026-12-25",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-25",
+      "updated": "2026-12-25"
+    },
+    {
+      "id": "neuralink-software-engineer-intern-robotics",
+      "company": "Neuralink",
+      "role": "Software Engineer Intern, Robotics",
+      "url": "https://job-boards.greenhouse.io/neuralink/jobs/5469305003",
+      "location": "Austin, TX / South San Francisco, CA",
+      "remote": false,
+      "pay": "$35/hr (aggregator relay of employer-posted range)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan 2026-12-25",
+      "tags": [
+        "swe",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-25",
+      "updated": "2026-12-25"
     }
   ]
 }
