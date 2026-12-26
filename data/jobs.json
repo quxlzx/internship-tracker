@@ -29600,6 +29600,112 @@
       "notes": "",
       "added": "2026-12-25",
       "updated": "2026-12-25"
+    },
+    {
+      "id": "kiewit-machine-learning-intern-kiewit-data-services-summer-2-2",
+      "company": "Kiewit",
+      "role": "Machine Learning Intern - Kiewit Data Services (Summer 2027)",
+      "url": "https://kiewitcareers.kiewit.com/job/Omaha-Machine-Learning-Intern-Kiewit-Data-Services-%28Summer-2027%29-NE-68046/1461116200/",
+      "location": "Omaha, NE",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-26",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "guardant-health-software-ai-intern-summer-2027",
+      "company": "Guardant Health",
+      "role": "Software AI Intern (Summer 2027)",
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
+      "location": "Palo Alto, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-26",
+      "tags": [
+        "ml",
+        "internship",
+        "agents"
+      ],
+      "notes": "",
+      "added": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "takeda-2027-summer-internship-program-manufacturing-science-",
+      "company": "Takeda",
+      "role": "2027 Summer Internship Program: Manufacturing Science AI/ML Intern",
+      "url": "https://takeda.wd502.myworkdayjobs.com/External/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+      "location": "Round Lake, IL",
+      "remote": false,
+      "pay": "$21/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-26",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "oceanx-data-ai-intern",
+      "company": "Oceanx",
+      "role": "Data & AI Intern",
+      "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
+      "location": "New York, NY",
+      "remote": false,
+      "pay": "$20/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-26",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "imc-trading-deep-learning-research-intern-summer-2027",
+      "company": "IMC Trading",
+      "role": "Deep Learning Research Intern - Summer 2027",
+      "url": "https://job-boards.greenhouse.io/imc/jobs/4907430101",
+      "location": "New York, NY",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-26",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-26",
+      "updated": "2026-12-26"
     }
   ]
 }
