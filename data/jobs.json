@@ -29706,6 +29706,113 @@
       "notes": "",
       "added": "2026-12-26",
       "updated": "2026-12-26"
+    },
+    {
+      "id": "nvidia-developer-relations-intern-physical-ai-summer-2027-2",
+      "company": "NVIDIA",
+      "role": "Developer Relations Intern, Physical AI - Summer 2027",
+      "url": "https://jobs.nvidia.com/careers/job/893399263418",
+      "location": "Santa Clara, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "dropped",
+      "source": "daily-scan-2026-12-27",
+      "tags": [
+        "ml",
+        "internship",
+        "ai-infra"
+      ],
+      "notes": "",
+      "added": "2026-12-27",
+      "updated": "2026-12-27"
+    },
+    {
+      "id": "clear-engineering-intern",
+      "company": "CLEAR",
+      "role": "Engineering Intern",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+      "location": "New York, NY",
+      "remote": false,
+      "pay": "$50/hr (employer-posted, via jobbie list relay)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-27",
+      "tags": [
+        "internship",
+        "swe"
+      ],
+      "notes": "",
+      "added": "2026-12-27",
+      "updated": "2026-12-27"
+    },
+    {
+      "id": "clear-conversational-ai-member-experience-intern",
+      "company": "CLEAR",
+      "role": "Conversational AI & Member Experience Intern",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+      "location": "New York, NY",
+      "remote": false,
+      "pay": "$26/hr (employer-posted, via jobbie list relay)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-27",
+      "tags": [
+        "ml",
+        "internship",
+        "ai-agents"
+      ],
+      "notes": "",
+      "added": "2026-12-27",
+      "updated": "2026-12-27"
+    },
+    {
+      "id": "dfo-data-ai-intern",
+      "company": "DFO",
+      "role": "Data & AI Intern",
+      "url": "https://job-boards.greenhouse.io/dforeferrals/jobs/6301296004",
+      "location": "New York, NY",
+      "remote": false,
+      "pay": "$20/hr (employer-posted, via jobbie list relay)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-27",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-27",
+      "updated": "2026-12-27"
+    },
+    {
+      "id": "netsmart-software-engineer-intern-summer-2027-internship",
+      "company": "Netsmart",
+      "role": "Software Engineer Intern (Summer 2027 Internship)",
+      "url": "https://ntst.wd1.myworkdayjobs.com/en-US/Careers/job/Software-Engineer-Intern--Summer-2027-Internship-_R015667",
+      "location": "Overland Park, KS",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-27",
+      "tags": [
+        "internship",
+        "swe"
+      ],
+      "notes": "",
+      "added": "2026-12-27",
+      "updated": "2026-12-27"
     }
   ]
 }
