@@ -29813,6 +29813,242 @@
       "notes": "",
       "added": "2026-12-27",
       "updated": "2026-12-27"
+    },
+    {
+      "id": "sps-commerce-software-engineer-intern-2",
+      "company": "SPS Commerce",
+      "role": "Software Engineer Intern",
+      "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
+      "location": "Minneapolis, MN",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "sargent-lundy-software-engineer-intern-summer-2027",
+      "company": "Sargent & Lundy",
+      "role": "Software Engineer Intern - Summer 2027",
+      "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889",
+      "location": "Chicago, IL",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "internship",
+        "swe"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "synopsys-ai-intern",
+      "company": "Synopsys",
+      "role": "AI Intern",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20168",
+      "location": "Sunnyvale, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "siemens-ai-software-developer-intern-t-i",
+      "company": "Siemens",
+      "role": "AI Software Developer Intern - T&I",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
+      "location": "Mason, OH",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship",
+        "swe"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "hubbell-engineering-intern-ai-software",
+      "company": "Hubbell",
+      "role": "Engineering Intern - AI Software",
+      "url": "https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/",
+      "location": "Herndon, VA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "new-york-power-authority-ai-engineer-intern",
+      "company": "New York Power Authority",
+      "role": "AI Engineer Intern",
+      "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/",
+      "location": "White Plains, NY",
+      "remote": false,
+      "pay": "$22/hr junior; $22/hr senior or May-2028 grad (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "applied-technical-services-agentic-ai-developer-intern",
+      "company": "Applied Technical Services",
+      "role": "Agentic AI Developer Intern",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564",
+      "location": "Marietta, GA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship",
+        "agents"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "mit-lincoln-laboratory-summer-research-program-intern-ai-mac",
+      "company": "MIT Lincoln Laboratory",
+      "role": "Summer Research Program Intern - AI & Machine Learning Researcher (Group 05-52)",
+      "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/",
+      "location": "Lexington, MA",
+      "remote": false,
+      "pay": "$29-$34.50/hr by year completed (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship",
+        "research"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "cincinnati-financial-data-science-intern",
+      "company": "Cincinnati Financial",
+      "role": "Data Science Intern",
+      "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
+      "location": "Fairfield, OH",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "guardant-health-software-ai-intern",
+      "company": "Guardant Health",
+      "role": "Software AI Intern",
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+      "location": "Palo Alto, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "dropped",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship",
+        "agents"
+      ],
+      "notes": "dup role of tracked R-101694-1 (same posting, sibling req id)",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "nvidia-treasury-accounting-ai-solution-engineer-intern-summe",
+      "company": "NVIDIA",
+      "role": "Treasury Accounting AI Solution Engineer Intern - Summer 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
+      "location": "Santa Clara, CA",
+      "remote": false,
+      "pay": "$62/hr (employer-posted, relayed via jobbie/speedy)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-28",
+      "tags": [
+        "ml",
+        "internship",
+        "business"
+      ],
+      "notes": "",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     }
   ]
 }
