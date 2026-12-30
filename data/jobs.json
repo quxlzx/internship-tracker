@@ -14315,7 +14315,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan 2026-11-11",
       "tags": [
         "ml",
@@ -14323,7 +14323,7 @@
       ],
       "notes": "",
       "added": "2026-11-11",
-      "updated": "2026-11-11"
+      "updated": "2026-12-30"
     },
     {
       "id": "terranova-ai-intern",
@@ -20597,7 +20597,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-11-21",
       "tags": [
         "ml",
@@ -20605,7 +20605,7 @@
       ],
       "notes": "",
       "added": "2026-11-21",
-      "updated": "2026-11-21"
+      "updated": "2026-12-30"
     },
     {
       "id": "bosch-agentic-ai-r-d-intern",
@@ -22377,7 +22377,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-11-30",
       "tags": [
         "ml",
@@ -22386,7 +22386,7 @@
       ],
       "notes": "",
       "added": "2026-11-30",
-      "updated": "2026-11-30"
+      "updated": "2026-12-30"
     },
     {
       "id": "t-mobile-summer-2027-software-engineering-internship-2",
@@ -23240,7 +23240,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-01",
       "tags": [
         "ml",
@@ -23248,7 +23248,7 @@
       ],
       "notes": "",
       "added": "2026-12-01",
-      "updated": "2026-12-01"
+      "updated": "2026-12-30"
     },
     {
       "id": "ideas-data-science-research-internship",
@@ -23576,7 +23576,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-01",
       "tags": [
         "ml",
@@ -23584,7 +23584,7 @@
       ],
       "notes": "",
       "added": "2026-12-01",
-      "updated": "2026-12-01"
+      "updated": "2026-12-30"
     },
     {
       "id": "skydio-autonomy-engineer-intern-computer-vision-deep-learnin-2",
@@ -23765,7 +23765,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-01",
       "tags": [
         "ml",
@@ -23773,7 +23773,7 @@
       ],
       "notes": "",
       "added": "2026-12-01",
-      "updated": "2026-12-01"
+      "updated": "2026-12-30"
     },
     {
       "id": "cotiviti-intern-ai-engineer-early-career-llm-context-data-la",
@@ -23891,7 +23891,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-01",
       "tags": [
         "ml",
@@ -23899,7 +23899,7 @@
       ],
       "notes": "",
       "added": "2026-12-01",
-      "updated": "2026-12-01"
+      "updated": "2026-12-30"
     },
     {
       "id": "the-nuclear-company-summer-2027-ai-ml-engineering-intern",
@@ -26749,14 +26749,14 @@
       "pay_source": "employer-posted",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-09",
       "tags": [
         "internship"
       ],
       "notes": "",
       "added": "2026-12-09",
-      "updated": "2026-12-09"
+      "updated": "2026-12-30"
     },
     {
       "id": "smartsheet-software-engineering-internship-knowledge-graph-t",
@@ -26769,7 +26769,7 @@
       "pay_source": "employer-posted",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-09",
       "tags": [
         "ml",
@@ -26777,7 +26777,7 @@
       ],
       "notes": "",
       "added": "2026-12-09",
-      "updated": "2026-12-09"
+      "updated": "2026-12-30"
     },
     {
       "id": "lucid-motors-intern-it-ai-engineering-summer-2027",
@@ -27049,7 +27049,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-10",
       "tags": [
         "ml",
@@ -27058,7 +27058,7 @@
       ],
       "notes": "",
       "added": "2026-12-10",
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     },
     {
       "id": "icapital-network-ai-summer-2027-intern",
@@ -27240,7 +27240,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-11",
       "tags": [
         "swe",
@@ -27248,7 +27248,7 @@
       ],
       "notes": "",
       "added": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-30"
     },
     {
       "id": "salesforce-summer-2027-intern-devops-engineer-security-gover",
@@ -27454,7 +27454,7 @@
       "pay_source": "employer-posted",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-12",
       "tags": [
         "swe",
@@ -27463,7 +27463,7 @@
       ],
       "notes": "",
       "added": "2026-12-12",
-      "updated": "2026-12-12"
+      "updated": "2026-12-30"
     },
     {
       "id": "planet-labs-intern-software-engineer-enterprise-ai",
@@ -27605,7 +27605,7 @@
       "pay_source": "employer-posted",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-13",
       "tags": [
         "ml",
@@ -27613,7 +27613,7 @@
       ],
       "notes": "",
       "added": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-30"
     },
     {
       "id": "rescale-intern-software-engineer-agent-platform",
@@ -27882,7 +27882,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-14",
       "tags": [
         "ml",
@@ -27891,7 +27891,7 @@
       ],
       "notes": "",
       "added": "2026-12-14",
-      "updated": "2026-12-14"
+      "updated": "2026-12-30"
     },
     {
       "id": "biomerieux-machine-learning-co-op-winter-spring-2027",
@@ -28454,7 +28454,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-17",
       "tags": [
         "swe",
@@ -28462,7 +28462,7 @@
       ],
       "notes": "",
       "added": "2026-12-17",
-      "updated": "2026-12-17"
+      "updated": "2026-12-30"
     },
     {
       "id": "lg-ai-research-ai-scientist-engineer-intern-ann-arbor",
@@ -28966,7 +28966,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-20",
       "tags": [
         "data",
@@ -28974,7 +28974,7 @@
       ],
       "notes": "",
       "added": "2026-12-20",
-      "updated": "2026-12-20"
+      "updated": "2026-12-30"
     },
     {
       "id": "copart-software-engineer-intern-2",
@@ -29402,7 +29402,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan-2026-12-23",
       "tags": [
         "swe",
@@ -29411,7 +29411,7 @@
       ],
       "notes": "",
       "added": "2026-12-23",
-      "updated": "2026-12-23"
+      "updated": "2026-12-30"
     },
     {
       "id": "nvidia-technical-marketing-engineer-intern-physical-ai-summe",
@@ -29549,7 +29549,7 @@
       "pay_source": "",
       "deadline": null,
       "term": "Summer 2027",
-      "status": "new",
+      "status": "closed",
       "source": "daily-scan 2026-12-24",
       "tags": [
         "swe",
@@ -29557,7 +29557,7 @@
       ],
       "notes": "",
       "added": "2026-12-24",
-      "updated": "2026-12-24"
+      "updated": "2026-12-30"
     },
     {
       "id": "amazon-front-end-engineer-internship-2027-us",
@@ -30467,6 +30467,158 @@
       "notes": "",
       "added": "2026-12-29",
       "updated": "2026-12-29"
+    },
+    {
+      "id": "rocket-lab-flight-software-intern-summer-2027",
+      "company": "Rocket Lab",
+      "role": "Flight Software Intern - Summer 2027",
+      "url": "https://boards.greenhouse.io/rocketlab/jobs/8232634003",
+      "location": "Long Beach, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-30",
+      "tags": [
+        "swe",
+        "summer-2027"
+      ],
+      "notes": "",
+      "added": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "sharp-electronics-ai-automation-summer-intern",
+      "company": "Sharp Electronics",
+      "role": "AI & Automation Summer Intern",
+      "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009",
+      "location": "Montvale, NJ",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-30",
+      "tags": [
+        "ai",
+        "automation",
+        "summer-2027"
+      ],
+      "notes": "",
+      "added": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "galaxy-2027-site-reliability-engineer-intern-afton-texas",
+      "company": "Galaxy",
+      "role": "2027 Site Reliability Engineer Intern - Afton, Texas",
+      "url": "https://boards.greenhouse.io/galaxydigitalservices/jobs/6265138004",
+      "location": "Afton, TX",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-30",
+      "tags": [
+        "infra",
+        "swe",
+        "summer-2027"
+      ],
+      "notes": "",
+      "added": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "sitime-intern-validation-and-software",
+      "company": "SiTime",
+      "role": "Intern, Validation and Software",
+      "url": "https://boards.greenhouse.io/sitimecorporation/jobs/4452953009",
+      "location": "Tempe, AZ",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-30",
+      "tags": [
+        "swe",
+        "validation",
+        "summer-2027"
+      ],
+      "notes": "",
+      "added": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "tyler-technologies-devops-engineer-intern-summer-2027",
+      "company": "Tyler Technologies",
+      "role": "DevOps Engineer Intern - Summer 2027",
+      "url": "https://jobs.jobvite.com/tylertech/job/o5APAfwO",
+      "location": "Plano, TX",
+      "remote": false,
+      "pay": "$20-$23/hr (employer-posted)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-30",
+      "tags": [
+        "devops",
+        "infra",
+        "swe",
+        "summer-2027"
+      ],
+      "notes": "",
+      "added": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "verition-group-2027-internship-ai-associate-equity-long-shor",
+      "company": "Verition Group",
+      "role": "2027 Internship - AI Associate: Equity Long/Short",
+      "url": "https://boards.greenhouse.io/veritiongroupllcinternships/jobs/5275320007",
+      "location": "New York, NY / Miami, FL / Greenwich & Norwalk, CT / San Francisco, CA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-30",
+      "tags": [
+        "ai",
+        "quant"
+      ],
+      "notes": "",
+      "added": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "verition-group-2027-technology-internship-us",
+      "company": "Verition Group",
+      "role": "2027 Technology Internship (US)",
+      "url": "https://boards.greenhouse.io/veritiongroupllcinternships/jobs/5260449007",
+      "location": "Chicago, IL",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2026-12-30",
+      "tags": [
+        "swe",
+        "tech"
+      ],
+      "notes": "",
+      "added": "2026-12-30",
+      "updated": "2026-12-30"
     }
   ]
 }
