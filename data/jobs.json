@@ -31197,6 +31197,279 @@
       "notes": "Bachelor in quals; Simplify age 23d = stale first-post, silent dedupe only",
       "added": "2027-01-01",
       "updated": "2027-01-01"
+    },
+    {
+      "id": "copart-inc-software-engineering-intern",
+      "company": "Copart, Inc.",
+      "role": "Software Engineering Intern",
+      "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Software-Engineering-Intern_JR113572",
+      "location": "Dallas, TX",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "backend",
+        "competitive"
+      ],
+      "notes": "score:70 | resume:Laynce_Lim_Backend_and_Software_Engineering | req:JR113572 | posted:2026-12-29 (CXS 3d; 72h edge) | status:open",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "amazon-cloud-hardware-development-engineer-intern-summer-202",
+      "company": "Amazon",
+      "role": "Cloud Hardware Development Engineer Intern, Summer 2027",
+      "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
+      "location": "Seattle/WA, Cupertino/CA, Denver/CO",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "systems",
+        "stretch"
+      ],
+      "notes": "score:66 | resume:Laynce_Lim_Systems_Engineering_and_Validation | req:10640394 | posted:~2026-12-31 (Simplify 1d) | status:open | grad-window Oct2027-Dec2029 OK; CS via related-fields",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "empower-summer-2027-intern-data-scientist",
+      "company": "Empower",
+      "role": "Summer 2027 Intern - Data Scientist",
+      "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Summer-2027-Intern---Data-Scientist_R0064444",
+      "location": "Greenwood Village, CO",
+      "remote": false,
+      "pay": "$50-69K/yr (jobbie employer-range relay)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "appliedai",
+        "stretch"
+      ],
+      "notes": "score:63 | resume:Laynce_Lim_Applied_AI_and_Automation | req:R0064444 | posted:2026-12-31 (CXS Yesterday) | status:open",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "terac-engineering-intern-2027-summer",
+      "company": "Terac",
+      "role": "Engineering Intern (2027 Summer)",
+      "url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "pay": "undisclosed (jobbie $187K figure = company expert-avg, NOT intern pay)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "appliedai",
+        "stretch"
+      ],
+      "notes": "score:62 | resume:Laynce_Lim_Applied_AI_and_Automation | req:5a7820f1-90f6-4c52-a749-d8b4a8fdf137 | posted:2026-12-30 (Ashby) | status:open",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "dalio-family-office-data-intern-summer-2027",
+      "company": "Dalio Family Office",
+      "role": "Data Intern - Summer 2027",
+      "url": "https://boards.greenhouse.io/marinomanagementllc/jobs/6307409004",
+      "location": "Westport, CT",
+      "remote": false,
+      "pay": "$42K/yr (jobbie employer-range relay)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "appliedai",
+        "stretch"
+      ],
+      "notes": "score:62 | resume:Laynce_Lim_Applied_AI_and_Automation | req:6307409004 | posted:2026-12-30 (jobbie+simplify) | status:open",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "hyundai-america-technical-center-adas-software-engineering-i",
+      "company": "Hyundai America Technical Center",
+      "role": "ADAS Software Engineering Intern (Internship - Summer 2027)",
+      "url": "https://career8.successfactors.com/career?career_company=hmc1&career_job_req_id=4611&lang=en_US&career_ns=job_listing&navBarLevel=JOB_SEARCH",
+      "location": "Superior Charter Twp, MI",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "backend",
+        "undated"
+      ],
+      "notes": "score:n-a | resume:none | req:4611 | posted:2026-12-04 (jobbie re-dated 01-01) | status:open | undergrad-OK; stale",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "paccar-technical-center-summer-internship-2027-control-syste",
+      "company": "PACCAR Technical Center",
+      "role": "Summer Internship 2027 - Control Systems Test Engineering",
+      "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Control-Systems-Test-Engineering-WA-98273-9671/1463131333/",
+      "location": "Mount Vernon, WA",
+      "remote": false,
+      "pay": "$25/hr undergrad (employer-posted body text)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "systems",
+        "undated"
+      ],
+      "notes": "score:n-a | resume:none | req:1463131333 | posted:~2026-12-03 (interninsider; jobbie re-dated 01-01) | status:open | junior+; stale",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "cnh-industrial-firmware-software-intern",
+      "company": "CNH Industrial",
+      "role": "Firmware Software Intern",
+      "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
+      "location": "Oak Brook, IL",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "systems",
+        "undated"
+      ],
+      "notes": "score:n-a | resume:none | req:5623 | posted:2026-11-03 (interninsider; jobbie re-dated) | status:open | BS/MS; stale",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "genmab-data-engineer-and-analyst-intern-databricks",
+      "company": "Genmab",
+      "role": "Data Engineer and Analyst Intern - Databricks",
+      "url": "https://careers.genmab.com/global/en/job/R18979",
+      "location": "Princeton, NJ",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "backend",
+        "undated"
+      ],
+      "notes": "score:n-a | resume:none | req:R18979 | posted:2026-12-15 (page JSON) | status:open | stale",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "lockheed-martin-software-engineer-intern-summer-2027",
+      "company": "Lockheed Martin",
+      "role": "Software Engineer Intern - Summer 2027",
+      "url": "https://builtin.com/job/software-engineer-intern-summer-2027/13649915",
+      "location": "Huntsville, AL",
+      "remote": false,
+      "pay": "$20.14-28.15/hr (aggregator: Indeed)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "backend",
+        "undated"
+      ],
+      "notes": "score:n-a | resume:none | req:none | posted:2026-12-16 (builtin JSON) | status:open | US Citizen + clearance req (Laynce clearance unknown); stale + walled ATS",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "skydio-embedded-software-engineer-intern-fall-2027",
+      "company": "Skydio",
+      "role": "Embedded Software Engineer Intern - Fall 2027",
+      "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+      "location": "San Mateo, CA (Remote OK)",
+      "remote": false,
+      "pay": "$47/hr undergrad (employer-posted page)",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Fall 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "systems",
+        "undated"
+      ],
+      "notes": "score:n-a | resume:none | req:8994767e-fd53-4ca2-b0ef-fe0923c1e260 | posted:2026-12-30 (Ashby) | status:open | term=Fall not Summer; undergrad OK",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "state-of-iowa-engineering-data-analytics-intern",
+      "company": "State of Iowa",
+      "role": "Engineering Data Analytics Intern",
+      "url": "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0",
+      "location": "Ames, IA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "appliedai",
+        "undated"
+      ],
+      "notes": "score:n-a | resume:none | req:5593990 | posted:2026-12-29 | status:open | weak fit",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "schneider-electric-summer-2027-firmware-software-engineer-in",
+      "company": "Schneider Electric",
+      "role": "Summer 2027 Firmware/Software Engineer Intern",
+      "url": "https://careers.se.com/jobs/145214?lang=en-us",
+      "location": "Cedar Rapids, IA",
+      "remote": false,
+      "pay": "",
+      "pay_source": "",
+      "deadline": null,
+      "term": "Summer 2027",
+      "status": "new",
+      "source": "daily-scan-2027-01-01",
+      "tags": [
+        "systems",
+        "undated"
+      ],
+      "notes": "score:n-a | resume:none | req:145214 | posted:2026-12-17 (LinkedIn) | status:unverifiable (careers.se.com curl 000 from Karina) | stale",
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
     }
   ]
 }
